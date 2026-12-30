@@ -4,14 +4,36 @@ An e-commerce site built with Laravel and React.
 
 ## Features
 
+- Allow sellers to list, add, and edit their products on the website
+- Allow users to buy products from sellers
+- Allow users to add reviews to products
+
 ## Database Schema
 
 **Users:**
 
 - ID
-- Name
+- First Name
+- Last Name
 - Email
 - Username
 - Password
 - Phone Number
-- Address
+- Address (for deliveries)
+- Cart
+- Role (Buyer and Seller)
+
+**Products:**
+- ID
+- Seller ID
+- Name
+- Price
+- Stock Quantity
+- Description
+
+**Reviews:**
+- ID
+- Buyer ID
+- Product ID
+- Rating
+- Review
