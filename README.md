@@ -19,9 +19,21 @@ An e-commerce site built with Laravel and React.
 - Username
 - Password
 - Phone Number
-- Address (for deliveries)
-- Cart
+- Addresses (for deliveries)
+- Cart ID
 - Role (Buyer and Seller)
+
+**Addresses:**
+
+- ID
+- User ID
+- Street Address
+- Street Address 2
+- City
+- State
+- Postal Code
+- Country Code
+- Is Default
 
 **Products:**
 - ID
@@ -37,3 +49,16 @@ An e-commerce site built with Laravel and React.
 - Product ID
 - Rating
 - Review
+
+**Cart:**
+
+- ID
+- User ID
+- Guest Token
+
+**Cart Items:**
+
+- ID
+- Cart ID
+- Product ID
+- Quantity
