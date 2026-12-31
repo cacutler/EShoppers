@@ -21,7 +21,7 @@ An e-commerce site built with Laravel and React.
 - Phone Number
 - Addresses (for deliveries)
 - Cart ID
-- Role (Buyer and Seller)
+- Role (Buyer, Seller, and Admin)
 
 **Addresses:**
 
